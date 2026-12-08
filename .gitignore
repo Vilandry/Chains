@@ -1,0 +1,23 @@
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Client
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "Chains", "--launch-profile", "https"],
+      "port": 7283,
+      "url": "https://localhost:7283"
+    },
+    {
+      "name": "client",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["Client/node_modules/vite/bin/vite.js", "Client", "--config", "Client/vite.config.ts", "--port", "5173", "--strictPort"],
+      "port": 5173
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Chains.Tests/Chains.Tests.csproj" />
+  <Project Path="Chains/Chains.csproj" />
+</Solution>
